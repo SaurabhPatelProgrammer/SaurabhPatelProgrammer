@@ -1,0 +1,25 @@
+<svg width="1280" height="360" viewBox="0 0 1280 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Saurabh Verma GitHub Profile Banner</title>
+  <desc id="desc">Professional banner for Saurabh Verma, Full Stack Developer.</desc>
+  <rect width="1280" height="360" fill="#0B2545"/>
+  <rect x="0" y="0" width="1280" height="360" fill="url(#grid)" opacity="0.22"/>
+  <path d="M0 270C160 232 286 246 419 274C573 306 706 305 850 262C996 218 1122 214 1280 250V360H0V270Z" fill="#123B66" opacity="0.75"/>
+  <path d="M904 78H1104C1124 78 1140 94 1140 114V220C1140 240 1124 256 1104 256H904C884 256 868 240 868 220V114C868 94 884 78 904 78Z" fill="#102F53" stroke="#5EB3F5" stroke-width="2" opacity="0.88"/>
+  <path d="M904 116H1140" stroke="#5EB3F5" stroke-width="2" opacity="0.65"/>
+  <circle cx="922" cy="98" r="6" fill="#36D399"/>
+  <circle cx="944" cy="98" r="6" fill="#FBBF24"/>
+  <circle cx="966" cy="98" r="6" fill="#F87171"/>
+  <rect x="910" y="138" width="170" height="10" rx="5" fill="#D7ECFF" opacity="0.9"/>
+  <rect x="910" y="164" width="126" height="10" rx="5" fill="#5EB3F5" opacity="0.86"/>
+  <rect x="910" y="190" width="188" height="10" rx="5" fill="#9BD8FF" opacity="0.72"/>
+  <rect x="910" y="216" width="96" height="10" rx="5" fill="#36D399" opacity="0.75"/>
+  <text x="72" y="118" fill="#FFFFFF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="0">Saurabh Verma</text>
+  <text x="76" y="166" fill="#BFE3FF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="26" font-weight="500">Full Stack Developer</text>
+  <text x="76" y="212" fill="#FFFFFF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="24" font-weight="600">MERN Stack | AWS | AI/LLM Integrations</text>
+  <text x="76" y="262" fill="#D7ECFF" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="20" font-weight="400">Building production-ready web platforms, admin dashboards, and serverless APIs.</text>
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#76B8E8" stroke-width="1"/>
+    </pattern>
+  </defs>
+</svg>
